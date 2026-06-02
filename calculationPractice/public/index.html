@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar Direct Drive Freezer - Engineering Design Tutor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Solar Direct Drive Freezer</h1>
+            <h2>Engineering Design Tutor</h2>
+            <p class="subtitle">Interactive Learning with ChatGPT</p>
+        </header>
+
+        <div class="chat-container">
+            <div id="chat-messages" class="chat-messages">
+                <div class="welcome-message">
+                    <h3>Welcome to Your Engineering Design Tutorial</h3>
+                    <p>This AI tutor will guide you through designing a Solar Direct Drive Freezer with Integrated Ice Bank.</p>
+                    <p>Type "Let's begin" or ask any question to start your learning journey through the 8 design modules.</p>
+                </div>
+            </div>
+
+            <div class="input-container">
+                <textarea 
+                    id="user-input" 
+                    placeholder="Type your message or calculation here..."
+                    rows="3"
+                ></textarea>
+                <div class="button-group">
+                    <button id="send-button" class="btn btn-primary">Send</button>
+                    <button id="reset-button" class="btn btn-secondary">Reset Conversation</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="info-panel">
+            <h3>Design Modules</h3>
+            <ol>
+                <li>System Requirements</li>
+                <li>Heat Load Analysis</li>
+                <li>Thermal Storage Design</li>
+                <li>Refrigeration Cycle Analysis</li>
+                <li>Compressor Sizing</li>
+                <li>Solar PV Design</li>
+                <li>Dynamic System Behavior</li>
+                <li>Validation</li>
+            </ol>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
